@@ -1,4 +1,4 @@
-# PE 90.1 — Marco de protección y programa de concienciación · Logisticfy
+# PE 90.1 · Marco de protección y programa de concienciación · Logisticfy
 
 **Autor:** Xavier Margalef Riestra · **Módulo:** PE 90.1 · **Fecha:** 25/11/2026
 
@@ -13,13 +13,13 @@ Marco de protección, programa de concienciación y material M-01 para la empres
    - [1.1 Análisis del contexto](#11-análisis-del-contexto-y-necesidades-de-protección)
    - [1.2 Principios de ciberseguridad](#12-principios-generales-de-ciberseguridad)
    - [1.3 Normativa del puesto](#13-normativa-de-protección-del-puesto-de-trabajo)
-   - [1.4 Obligaciones RGPD / LOPD-GDD](#14-obligaciones-legales-complementarias--rgpd--lopd-gdd)
+   - [1.4 Obligaciones RGPD / LOPD-GDD](#14-obligaciones-legales-complementarias-rgpd--lopd-gdd)
    - [1.5 Herramientas recomendadas](#15-herramientas-de-implementación-recomendadas)
 3. [Programa de concienciación](#2-programa-de-concienciación)
    - [2.1 Objetivos y destinatarios](#21-objetivos-y-destinatarios)
    - [2.2 Plan de acciones](#22-plan-de-acciones-de-concienciación)
    - [2.3 Seguimiento e indicadores](#23-seguimiento-y-evaluación-del-programa)
-4. [Material de concienciación — M-01](#3-material-de-concienciación)
+4. [Material de concienciación: M-01](#3-material-de-concienciación)
 5. [Decisiones](#decisiones)
 6. [Fuentes, supuestos y autoría](#4-fuentes-supuestos-y-autoría)
 
@@ -57,9 +57,9 @@ Marco de protección, programa de concienciación y material M-01 para la empres
 **De:** Área de Seguridad de la Información  
 **Asunto:** Propuesta de marco de protección y programa de concienciación
 
-Logisticfy gestiona entre 80 y 120 expediciones diarias para 25 clientes B2B. La operativa depende de tres sistemas críticos — plataforma web, API de transportistas y base de datos — y de un equipo de 20 personas que maneja datos de clientes, envíos y facturación de forma continua.
+Logisticfy gestiona entre 80 y 120 expediciones diarias para 25 clientes B2B. La operativa depende de tres sistemas críticos (plataforma web, API de transportistas y base de datos) y de un equipo de 20 personas que maneja datos de clientes, envíos y facturación de forma continua.
 
-Este documento propone el marco de protección y el programa de concienciación como primer paso estructurado hacia un SGSI alineado con ISO/IEC 27001:2022. No es el resultado de una auditoría técnica: es una propuesta basada en el análisis del contexto, los activos identificados y los riesgos de mayor probabilidad de impacto para el negocio.
+Este documento propone el marco de protección y el programa de concienciación como primer paso estructurado hacia un SGSI alineado con ISO/IEC 27001:2022. No sale de una auditoría técnica. La propuesta se basa en el análisis del contexto, los activos identificados y los riesgos de mayor probabilidad de impacto para el negocio.
 
 **Estado de partida**
 
@@ -74,9 +74,9 @@ Este documento propone el marco de protección y el programa de concienciación 
 
 **Lo que propone este documento**
 
-1. **Marco de protección** — seis principios de ciberseguridad, diez normas operativas con destinatarios y mecanismos de verificación, y el procedimiento para que Dirección respalde y comunique el marco al equipo.
-2. **Programa de concienciación** — cuatro objetivos priorizados por riesgo, cuatro acciones concretas con responsable y temporalización, e indicadores para medir si el programa funciona.
-3. **Material M-01** — guía de conductas seguras lista para distribuir, formato A4 una cara.
+1. Marco de protección: seis principios de ciberseguridad, diez normas operativas con destinatarios y mecanismos de verificación, y el procedimiento para que Dirección respalde y comunique el marco al equipo.
+2. Programa de concienciación: cuatro objetivos priorizados por riesgo, cuatro acciones concretas con responsable y temporalización, e indicadores para medir si el programa funciona.
+3. Material M-01: guía de conductas seguras lista para distribuir, formato A4 una cara.
 
 **Próximos pasos**
 
@@ -91,7 +91,7 @@ Este documento propone el marco de protección y el programa de concienciación 
 | 🟡 Media | Configurar SPF + DKIM + DMARC | Mes 1 |
 | 🟡 Media | Simulacro de phishing con feedback grupal | Mes 2 |
 
-El coste de estas acciones es bajo. El riesgo de no hacerlas — una brecha de datos de clientes, una caída sin recuperación, un ex-empleado con acceso activo — es alto y golpea directo en la operativa y en la relación con los clientes.
+El coste de estas acciones es bajo. No hacerlas deja abiertas una brecha de datos de clientes, una caída sin recuperación o un ex-empleado con acceso activo, y cualquiera de las tres afecta a la operativa y a los clientes.
 
 Un SGSI se construye por capas. Todo lo que hay aquí se puede hacer con los recursos actuales y es la base sobre la que seguir construyendo.
 
@@ -132,7 +132,7 @@ Los principios siguientes orientan las decisiones de protección. No son normas 
 | ID | Principio | Aplicación en Logisticfy | Justificación |
 |---|---|---|---|
 | P-01 | **Mínimo privilegio** | Cada persona accede únicamente a los sistemas y datos que necesita para su función. Operaciones no necesita acceso a datos de facturación; Comercial no necesita acceso técnico al backoffice | DAT-01 e IAM-01: el acceso excesivo es la causa principal de brechas internas y el hallazgo de mayor riesgo del análisis. Control 8.2, ISO/IEC 27002:2022 |
-| P-02 | **Responsabilidad en la custodia** | Cada activo tiene un propietario designado que responde de su protección. No es responsabilidad colectiva difusa: si es de todos, no es de nadie | ISO/IEC 27001:2022, control 5.9. Sin propietario asignado, ningún activo se protege de forma sostenida. Aplica a todos los activos del inventario |
+| P-02 | **Responsabilidad en la custodia** | Cada activo tiene un propietario designado que responde de su protección. Si un activo no tiene dueño, nadie se encarga de él | ISO/IEC 27001:2022, control 5.9. Sin propietario asignado, ningún activo se protege de forma sostenida. Aplica a todos los activos del inventario |
 | P-03 | **Proporcionalidad al riesgo** | Las medidas de seguridad se dimensionan al riesgo que mitigan. Una empresa de 20 personas no necesita los controles de un operador de infraestructuras críticas, pero sí los que protegen DAT-01 y la continuidad del servicio | Evita la burocracia que paraliza el negocio y el gasto en controles que no aportan valor real. Base metodológica: ISO/IEC 27005:2022 |
 | P-04 | **Continuidad operativa** | Los sistemas críticos (DAT-01, SW-01, INF-01) tienen un plan de recuperación ante fallo con RTO y RPO definidos y probados. Si algo cae, se sabe cuánto tarda en volver y cómo | BKP-01: el backup existe, pero si la restauración no se ha probado y documentado, no hay garantía de continuidad. Referencia: ISO 22301:2019 |
 | P-05 | **Concienciación como primer control** | El equipo es la primera y más efectiva línea de defensa. Ningún control técnico compensa un clic en un phishing o una contraseña compartida | COM-01 y HW-01: el vector humano es el más probable en una empresa de este tamaño. Es además el de menor coste de mitigación. Control 6.3, ISO/IEC 27002:2022 |
@@ -144,11 +144,11 @@ Los principios anteriores y la normativa que los desarrolla necesitan el visto b
 
 **Procedimiento propuesto:**
 
-1. **Presentación a Dirección** (semana 1) — sesión de 30 minutos con el CEO y el responsable de operaciones. Se presentan los seis principios, su justificación en el contexto de Logisticfy y las normas derivadas. El objetivo es que Dirección entienda por qué existen estos criterios, no solo que los apruebe.
+1. Presentación a Dirección (semana 1): sesión de 30 minutos con el CEO y el responsable de operaciones. Se presentan los seis principios, su justificación en el contexto de Logisticfy y las normas derivadas. El objetivo es que Dirección entienda por qué existen estos criterios, no solo que los apruebe.
 
-2. **Documentación del respaldo** — acta de reunión firmada por el CEO que recoge su conocimiento y aprobación del marco de protección. Queda archivada como evidencia de liderazgo visible (ISO/IEC 27001:2022, cláusula 5.1).
+2. Documentación del respaldo: acta de reunión firmada por el CEO que recoge su conocimiento y aprobación del marco de protección. Queda archivada como evidencia de liderazgo visible (ISO/IEC 27001:2022, cláusula 5.1).
 
-3. **Comunicación al personal** — el CEO comunica al equipo el lanzamiento del marco de seguridad en un mensaje breve (email o reunión general), dejando claro que viene de Dirección. Esa comunicación marca la diferencia entre una norma que se sigue y una que se ignora.
+3. Comunicación al personal: el CEO comunica al equipo el lanzamiento del marco de seguridad en un mensaje breve (email o reunión general), dejando claro que viene de Dirección. Si el mensaje viene de Dirección, es más fácil que el equipo cumpla las normas.
 
 ---
 
@@ -182,21 +182,21 @@ Los principios anteriores y la normativa que los desarrolla necesitan el visto b
 
 ---
 
-### 1.4 Obligaciones legales complementarias — RGPD / LOPD-GDD
+### 1.4 Obligaciones legales complementarias: RGPD / LOPD-GDD
 
 ISO/IEC 27001:2022 no reemplaza las obligaciones del Reglamento General de Protección de Datos (RGPD, Reglamento EU 2016/679) ni de su transposición española en la Ley Orgánica 3/2018 (LOPD-GDD). Son marcos paralelos que se solapan en los controles técnicos pero tienen exigencias propias que hay que cumplir.
 
-**Por qué aplica a Logisticfy:** la empresa trata datos personales de forma habitual — datos de contacto de clientes B2B, datos de destinatarios de envíos, registros de comunicaciones. DAT-01, COM-01 y EXT-01 son los activos directamente implicados.
+**Por qué aplica a Logisticfy:** la empresa trata datos personales de forma habitual: datos de contacto de clientes B2B, datos de destinatarios de envíos, registros de comunicaciones. DAT-01, COM-01 y EXT-01 son los activos directamente implicados.
 
 | Obligación | Base legal | Activo implicado | Estado estimado |
 |---|---|---|---|
-| **RAT** — Registro de Actividades de Tratamiento: qué datos se tratan, con qué finalidad, quién los trata y durante cuánto tiempo | RGPD Art. 30 | DAT-01 · COM-01 · EXT-01 | 🔴 Sin evidencia |
-| **Base legal por tratamiento** — cada tratamiento de datos necesita una base legal documentada (ejecución de contrato, interés legítimo, consentimiento, etc.) | RGPD Art. 6 | DAT-01 · COM-01 | 🔴 No verificado |
-| **Acuerdos con encargados** — los transportistas (EXT-01) tratan datos de destinatarios. Necesitan contrato de encargo de tratamiento con cláusulas de seguridad | RGPD Art. 28 | EXT-01 | 🔴 Sin evidencia |
-| **Canal de derechos de interesados** — los destinatarios pueden ejercer derechos de acceso, supresión, rectificación y portabilidad. Debe haber canal y plazo de respuesta (1 mes) | RGPD Art. 15-22 | DAT-01 · COM-01 | 🔴 Sin procedimiento |
-| **Notificación de brechas** — una brecha que afecte a datos personales hay que notificarla a la AEPD en 72 horas | RGPD Art. 33-34 | Todos | 🔴 Sin procedimiento |
-| **Período de conservación** — definir por cuánto tiempo se guardan los datos de expediciones, clientes y facturación | RGPD Art. 5.1.e | DAT-01 | 🔴 No definido |
-| **Privacidad desde el diseño** — los sistemas nuevos incorporan privacidad desde el diseño y por defecto | RGPD Art. 25 | SW-01 · SW-02 | 🟡 A validar |
+| RAT (Registro de Actividades de Tratamiento): qué datos se tratan, con qué finalidad, quién los trata y durante cuánto tiempo | RGPD Art. 30 | DAT-01 · COM-01 · EXT-01 | 🔴 Sin evidencia |
+| Base legal por tratamiento: cada tratamiento de datos necesita una base legal documentada (ejecución de contrato, interés legítimo, consentimiento, etc.) | RGPD Art. 6 | DAT-01 · COM-01 | 🔴 No verificado |
+| Acuerdos con encargados: los transportistas (EXT-01) tratan datos de destinatarios. Necesitan contrato de encargo de tratamiento con cláusulas de seguridad | RGPD Art. 28 | EXT-01 | 🔴 Sin evidencia |
+| Canal de derechos de interesados: los destinatarios pueden ejercer derechos de acceso, supresión, rectificación y portabilidad. Debe haber canal y plazo de respuesta (1 mes) | RGPD Art. 15-22 | DAT-01 · COM-01 | 🔴 Sin procedimiento |
+| Notificación de brechas: una brecha que afecte a datos personales hay que notificarla a la AEPD en 72 horas | RGPD Art. 33-34 | Todos | 🔴 Sin procedimiento |
+| Período de conservación: definir por cuánto tiempo se guardan los datos de expediciones, clientes y facturación | RGPD Art. 5.1.e | DAT-01 | 🔴 No definido |
+| Privacidad desde el diseño: los sistemas nuevos incorporan privacidad desde el diseño y por defecto | RGPD Art. 25 | SW-01 · SW-02 | 🟡 A validar |
 
 > **Nota sobre el DPD:** la LOPD-GDD no obliga a designar un Delegado de Protección de Datos para empresas del perfil de Logisticfy (actividad no incluida en el Art. 37 RGPD). Conviene designar un responsable interno de privacidad — puede ser el mismo Responsable IT — para centralizar las obligaciones y ser el punto de contacto con la AEPD si hace falta.
 
@@ -218,14 +218,14 @@ Las normas de la sección 1.3 y los controles de ISO/IEC 27002:2022 que las resp
 
 | Control ISO 27002:2022 | Norma asociada | Herramienta recomendada | Coste aprox. | Justificación |
 |---|---|---|---|---|
-| **5.17** — Información de autenticación | N-01 / N-02 | **Bitwarden for Business** (open source, self-hosteable o cloud) | ~3 €/u/mes | Gestor de contraseñas corporativo. Elimina contraseñas débiles, reutilizadas o compartidas. Genera contraseñas fuertes y las centraliza bajo control IT. Alternativa: 1Password Teams |
-| **8.5** — Autenticación segura | N-03 | **Microsoft Authenticator** (si tienen M365) o **Authy** | Gratuito | MFA por TOTP. Se integra con cualquier sistema que soporte 2FA estándar |
-| **5.14** — Transferencia de información | N-08 / COM-01 | **SPF + DKIM + DMARC** (configuración DNS del dominio de correo) | 0 € — solo configuración | Hardening del correo corporativo. Previene spoofing del dominio de Logisticfy y reduce el phishing entrante. Verificable con MXToolbox o mail-tester.com |
-| **8.8** — Gestión de vulnerabilidades técnicas | INF-01 / SW-01 | **unattended-upgrades** (Ubuntu) + **Lynis** | 0 € | Parches automáticos del SO en INF-01. Lynis genera un informe de hardening del servidor con recomendaciones priorizadas |
-| **5.18** — Derechos de acceso | N-01 / IAM-01 | **Checklist de revisión de accesos** (hoja de cálculo) + auditoría trimestral | 0 € | Revisión manual trimestral: IT compara cuentas activas en cada sistema contra la lista de empleados vigente. Detecta cuentas huérfanas |
-| **8.13** — Copias de seguridad | BKP-01 | **Procedimiento de prueba de restauración documentado** + backup existente con logs verificables | 0 € adicional | El problema de BKP-01 no es de herramienta sino de proceso. Se necesita un procedimiento firmado con fecha, resultado y responsable |
-| **5.30** — Preparación para la continuidad | BKP-01 / INF-01 | **Restic** o **BorgBackup** (open source) | 0 € | Verifican la integridad de cada copia automáticamente. Para evaluar si la solución actual lo hace |
-| **8.16** — Monitorización de actividades | MON-01 | **Syslog centralizado** en INF-01 + **Fail2ban** | 0 € | Logs centralizados con retención mínima de 90 días. Fail2ban bloquea automáticamente IPs con intentos de acceso fallidos repetidos |
+| 5.17 Información de autenticación | N-01 / N-02 | **Bitwarden for Business** (open source, self-hosteable o cloud) | ~3 €/u/mes | Gestor de contraseñas corporativo. Elimina contraseñas débiles, reutilizadas o compartidas. Genera contraseñas fuertes y las centraliza bajo control IT. Alternativa: 1Password Teams |
+| 8.5 Autenticación segura | N-03 | **Microsoft Authenticator** (si tienen M365) o **Authy** | Gratuito | MFA por TOTP. Se integra con cualquier sistema que soporte 2FA estándar |
+| 5.14 Transferencia de información | N-08 / COM-01 | **SPF + DKIM + DMARC** (configuración DNS del dominio de correo) | 0 €, solo configuración | Hardening del correo corporativo. Previene spoofing del dominio de Logisticfy y reduce el phishing entrante. Verificable con MXToolbox o mail-tester.com |
+| 8.8 Gestión de vulnerabilidades técnicas | INF-01 / SW-01 | **unattended-upgrades** (Ubuntu) + **Lynis** | 0 € | Parches automáticos del SO en INF-01. Lynis genera un informe de hardening del servidor con recomendaciones priorizadas |
+| 5.18 Derechos de acceso | N-01 / IAM-01 | **Checklist de revisión de accesos** (hoja de cálculo) + auditoría trimestral | 0 € | Revisión manual trimestral: IT compara cuentas activas en cada sistema contra la lista de empleados vigente. Detecta cuentas huérfanas |
+| 8.13 Copias de seguridad | BKP-01 | **Procedimiento de prueba de restauración documentado** + backup existente con logs verificables | 0 € adicional | El problema de BKP-01 no es de herramienta sino de proceso. Se necesita un procedimiento firmado con fecha, resultado y responsable |
+| 5.30 Preparación para la continuidad | BKP-01 / INF-01 | **Restic** o **BorgBackup** (open source) | 0 € | Verifican la integridad de cada copia automáticamente. Para evaluar si la solución actual lo hace |
+| 8.16 Monitorización de actividades | MON-01 | **Syslog centralizado** en INF-01 + **Fail2ban** | 0 € | Logs centralizados con retención mínima de 90 días. Fail2ban bloquea automáticamente IPs con intentos de acceso fallidos repetidos |
 
 > Criterio de selección: se priorizan herramientas de código abierto o con tier gratuito funcional, siguiendo el principio P-03 (proporcionalidad al riesgo) y el tamaño real de la empresa. Las comerciales aparecen como alternativa cuando el coste compensa.
 
@@ -321,7 +321,7 @@ Los ataques de phishing imitan correos de transportistas, clientes o compañeros
 
 **Cómo reportar un incidente**
 
-Si detectas algo raro — un acceso que no reconoces, un correo sospechoso, un comportamiento extraño del sistema — avisa a IT en menos de una hora.
+Si detectas algo raro (un acceso que no reconoces, un correo sospechoso, algo extraño en el sistema), avisa a IT en menos de una hora.
 
 📧 **[dirección correo IT]** &nbsp;&nbsp; 📞 **[teléfono o extensión IT]**
 
@@ -329,7 +329,7 @@ No hace falta estar seguro de que es un problema. Si tienes dudas, reporta. No s
 
 ---
 
-*Versión 1.0 — noviembre 2026 — Responsable IT, Logisticfy*
+*Versión 1.0 · noviembre 2026 · Responsable IT, Logisticfy*
 
 ---
 
@@ -390,7 +390,7 @@ No hace falta estar seguro de que es un problema. Si tienes dudas, reporta. No s
 
 ### 4.3 Autoría y herramientas
 
-Documento elaborado como práctica profesional del módulo PE 90.1. Las decisiones de diseño — selección de principios, priorización de normas, estructura del programa de concienciación y contenido de M-01 — son propias, basadas en la lectura directa de ISO/IEC 27001:2022 e ISO/IEC 27002:2022.
+Documento elaborado como práctica profesional del módulo PE 90.1. Las decisiones de diseño (selección de principios, priorización de normas, estructura del programa de concienciación y contenido de M-01) son mías, basadas en la lectura directa de ISO/IEC 27001:2022 e ISO/IEC 27002:2022.
 
 ### 4.4 Uso de IA generativa
 
